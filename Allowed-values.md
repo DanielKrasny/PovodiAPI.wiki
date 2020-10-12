@@ -1,0 +1,3 @@
+- **type** - string, values: pmo/pla/pod/poh/pvl
+- **service** - string, values: nadrze/sap/srazky
+- **stationID** - string, except for the **pmo** type allowed format id|oid (eg. 11|2 is *Chrudimka - Hamry* station in *pla*), **pmo** has only numbers in string (may start with 0)
